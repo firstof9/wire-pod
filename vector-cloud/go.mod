@@ -10,7 +10,7 @@ require (
 	github.com/digital-dream-labs/api-clients v0.0.0-20210830180812-99d038d08a9d
 	github.com/digital-dream-labs/hugh v0.0.0-20201230195335-18bf4b22cf9d
 	github.com/fsouza/go-dockerclient v1.6.6
-	github.com/golang/glog v1.0.0 // indirect
+	github.com/golang/glog v1.2.4 // indirect
 	github.com/golang/protobuf v1.5.2
 	github.com/google/uuid v1.1.2
 	github.com/grpc-ecosystem/grpc-gateway v1.16.0
